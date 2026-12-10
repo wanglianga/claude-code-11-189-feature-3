@@ -1,8 +1,9 @@
-// 零依赖样本生成器：重建两版换乘广播的四段 800ms 录音。
-// 规格与题面附件一致：16kHz / 16bit / mono / 每段 0.8s / 恒幅正弦声标。
-// 旧版 R1：260Hz（换乘方向段）+ 340Hz（入口段）
-// 现行版 R2：440Hz（换乘方向段）+ 520Hz（入口段）
-// 四段文件同尺寸（25644 字节），两轮冷开校听复用同一批文件。
+// 零依赖样本生成器：重建本题同一批“例行稿 + 两条演练稿”合成录音。
+// 规格与 /task-input/fixture 附件完全一致：16kHz / 16bit / mono / 恒幅正弦（PEAK=22937）。
+//   例行稿 platform-left.wav  6.0s = 300Hz(0–2s) + 400Hz(2–4s) + 500Hz(4–6s)，192044B
+//   演练稿 interrupt.wav       0.6s 恒 620Hz，19244B
+//   演练稿 interrupt-alt.wav   0.6s 恒 700Hz，19244B
+// 所有分界/时长均为整数周期，按样本序号直接合成即可与附件字节一致（可用 cmp 核对）。
 import { writeFile, mkdir } from 'node:fs/promises'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -11,12 +12,9 @@ const here = dirname(fileURLToPath(import.meta.url))
 const OUT_DIR = join(here, '..', 'public', 'samples')
 
 const SAMPLE_RATE = 16000
-const DURATION_S = 0.8
-const PEAK = 22937 // 与附件样本相同的 16bit 振幅
-const VERSIONS = [
-  { id: 'R1', label: '旧版', markers: [260, 340] },
-  { id: 'R2', label: '现行版', markers: [440, 520] },
-]
+// 附件样本的振幅写法为 0.7 * 32767（JS 浮点即 22936.899999999998），
+// 配合 Math.round 量化；按此合成与附件三个 wav 逐字节一致（已用 cmp/逐样本核对）。
+const PEAK = 0.7 * 32767
 
 function encodeWavPcm16(samples) {
   const dataBytes = samples.length * 2
@@ -40,37 +38,55 @@ function encodeWavPcm16(samples) {
   return buf
 }
 
-function sine(freqHz) {
-  const n = Math.round(SAMPLE_RATE * DURATION_S)
+function tone(freqHz, seconds) {
+  const n = Math.round(SAMPLE_RATE * seconds)
   const out = new Array(n)
-  for (let i = 0; i < n; i++) out[i] = PEAK * Math.sin((2 * Math.PI * freqHz * i) / SAMPLE_RATE)
+  for (let i = 0; i < n; i++) {
+    out[i] = PEAK * Math.sin((2 * Math.PI * freqHz * i) / SAMPLE_RATE)
+  }
   return out
 }
 
+// 例行稿：三段各 2 秒，声标 300 / 400 / 500 Hz。
+const routineSamples = [
+  ...tone(300, 2),
+  ...tone(400, 2),
+  ...tone(500, 2),
+]
+
+const files = [
+  { name: 'platform-left.wav', samples: routineSamples, desc: '例行稿 300/400/500Hz 6.0s' },
+  { name: 'interrupt.wav', samples: tone(620, 0.6), desc: '演练稿 A 620Hz 0.6s' },
+  { name: 'interrupt-alt.wav', samples: tone(700, 0.6), desc: '演练稿 B 700Hz 0.6s' },
+]
+
 const manifest = {
-  scriptName: '换乘方向与东口入口',
-  title: '换乘广播（新旧两版共用同一稿名）',
-  segmentMs: 800,
+  consoleName: '广播插听校听台',
   sampleRate: SAMPLE_RATE,
-  segments: [
-    { index: 1, role: '换乘方向', text: '请从东侧通道换乘。' },
-    { index: 2, role: '入口', text: '请使用东口进站。' },
+  networkProfile: { throughputMbps: 4, rttMs: 100 },
+  routine: {
+    id: 'platform-left',
+    file: 'platform-left.wav',
+    label: '例行广播 · 甲站常规稿',
+    durationSec: 6,
+    sizeBytes: 192044,
+    segments: [
+      { fromSec: 0, toSec: 2, hz: 300, label: '例行声标① 300Hz' },
+      { fromSec: 2, toSec: 4, hz: 400, label: '例行声标② 400Hz（甲站 2.00s 分界）' },
+      { fromSec: 4, toSec: 6, hz: 500, label: '例行声标③ 500Hz' },
+    ],
+  },
+  drills: [
+    { id: 'interrupt', file: 'interrupt.wav', label: '演练稿 A', toneHz: 620, durationSec: 0.6, sizeBytes: 19244 },
+    { id: 'interrupt-alt', file: 'interrupt-alt.wav', label: '演练稿 B', toneHz: 700, durationSec: 0.6, sizeBytes: 19244 },
   ],
-  versions: [],
 }
 
 await mkdir(OUT_DIR, { recursive: true })
-for (const v of VERSIONS) {
-  const files = []
-  for (let seg = 0; seg < 2; seg++) {
-    const suffix = seg === 0 ? 'a' : 'b'
-    const name = `${v.id}-${suffix}.wav`
-    const wav = encodeWavPcm16(sine(v.markers[seg]))
-    await writeFile(join(OUT_DIR, name), wav)
-    files.push(name)
-    console.log(`${name}  ${v.markers[seg]}Hz  ${wav.length}B  ${DURATION_S}s`)
-  }
-  manifest.versions.push({ id: v.id, label: v.label, files, markerHz: v.markers })
+for (const f of files) {
+  const wav = encodeWavPcm16(f.samples)
+  await writeFile(join(OUT_DIR, f.name), wav)
+  console.log(`${f.name}  ${wav.length}B  ${f.desc}`)
 }
-await writeFile(join(OUT_DIR, 'manifest.json'), JSON.stringify(manifest, null, 2))
+await writeFile(join(OUT_DIR, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n')
 console.log('manifest.json 已写出')

@@ -1,141 +1,3467 @@
 {
-  "startedAt": "2026-12-10T18:40:47.374Z",
+  "startedAt": "2026-12-10T23:00:33.625Z",
   "limits": {
-    "onsetMs": 1200,
-    "seamMs": 90,
-    "audioBudgetBytes": 98304
+    "exitAudioMs": 100,
+    "exitWallMs": 100,
+    "warmOnsetMs": 180,
+    "coldOnsetMs": 1200,
+    "readyOnsetMs": 180,
+    "rejoinMs": 250
   },
-  "round1": {
-    "state": "两段已听完",
-    "activeVersion": "R2",
-    "onsetMs": 230,
-    "seamGapMs": 0,
-    "finishElapsedMs": 2019.2000000001863,
-    "audioBytes": 51288,
-    "traces": [
-      {
-        "file": "R2-a.wav",
-        "ttfbMs": 106,
-        "bytes": 25644,
-        "completed": true,
-        "aborted": false
+  "network": "throttle-server: 4Mbps (500000 B/s) + 100ms RTT TTFB + Cache-Control: no-store",
+  "samples": {
+    "routine": "platform-left.wav",
+    "drillA": "interrupt.wav",
+    "drillB": "interrupt-alt.wav",
+    "byteSizes": {
+      "platform-left.wav": 192044,
+      "interrupt.wav": 19244,
+      "interrupt-alt.wav": 19244
+    }
+  },
+  "scenarios": {
+    "cold": {
+      "posPoll": 0.8101133786848072,
+      "sawWaiting": true,
+      "waitingText": "演练稿仍在传输，等待到齐… 旧例行声已在动作后退出，等待期间不会冒出任何旧声。",
+      "episode": {
+        "seq": 1,
+        "drillId": "interrupt",
+        "outcome": "completed",
+        "clickAtPerf": 2027.5999999977648,
+        "actionAudioClock": 1.390294784580499,
+        "resumeAtAudioClock": 2.152517006802721,
+        "interruptedPosSec": 0.8478458049886621,
+        "expectedResumeHz": 300,
+        "exitAudioMs": 5.804988662131416,
+        "exitWallMs": 11.900000002235174,
+        "strictRoutineWindowsAfterAction": 0,
+        "strictRoutineFrames": [],
+        "onsetFrameAtDeltaMs": 169.90000000223517,
+        "clickToReadyMs": 146.19999999925494,
+        "clickToOnsetMs": 169.90000000223517,
+        "readyToOnsetMs": 23.600000001490116,
+        "clickToScheduledMs": 162.22222222222226,
+        "drillFrames": [
+          {
+            "at": 2197.5,
+            "frame": 68480,
+            "audioEndSec": 1.5528344671201815,
+            "power": 0.03025090390854103,
+            "hz": 612.5,
+            "band": "drill-620"
+          },
+          {
+            "at": 2217.599999997765,
+            "frame": 69632,
+            "audioEndSec": 1.5789569160997732,
+            "power": 0.24394509944282974,
+            "hz": 620.0351493848858,
+            "band": "drill-620"
+          },
+          {
+            "at": 2247.5,
+            "frame": 70784,
+            "audioEndSec": 1.605079365079365,
+            "power": 0.2470594978409341,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 2277.5,
+            "frame": 71936,
+            "audioEndSec": 1.6312018140589568,
+            "power": 0.2427867420023568,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 2297.5,
+            "frame": 73088,
+            "audioEndSec": 1.6573242630385487,
+            "power": 0.24631861961882354,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 2327.5,
+            "frame": 74240,
+            "audioEndSec": 1.6834467120181407,
+            "power": 0.2450966152909768,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 2347.5,
+            "frame": 75392,
+            "audioEndSec": 1.7095691609977324,
+            "power": 0.243465844814014,
+            "hz": 620.0351493848858,
+            "band": "drill-620"
+          },
+          {
+            "at": 2377.5,
+            "frame": 76544,
+            "audioEndSec": 1.7356916099773243,
+            "power": 0.24722511978632505,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 2407.5,
+            "frame": 77696,
+            "audioEndSec": 1.761814058956916,
+            "power": 0.2430080262354809,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 2427.5,
+            "frame": 78848,
+            "audioEndSec": 1.787936507936508,
+            "power": 0.2458089227851445,
+            "hz": 620.5440900562852,
+            "band": "drill-620"
+          },
+          {
+            "at": 2457.5,
+            "frame": 80000,
+            "audioEndSec": 1.8140589569160999,
+            "power": 0.2456685035833916,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 2487.5,
+            "frame": 81152,
+            "audioEndSec": 1.8401814058956916,
+            "power": 0.24308587367298662,
+            "hz": 620.0351493848858,
+            "band": "drill-620"
+          },
+          {
+            "at": 2507.5,
+            "frame": 82304,
+            "audioEndSec": 1.8663038548752835,
+            "power": 0.2472443143412017,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 2537.5,
+            "frame": 83456,
+            "audioEndSec": 1.8924263038548752,
+            "power": 0.24335820623943188,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 2557.5,
+            "frame": 84608,
+            "audioEndSec": 1.9185487528344671,
+            "power": 0.24524484719545303,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 2587.89999999851,
+            "frame": 85760,
+            "audioEndSec": 1.944671201814059,
+            "power": 0.24619569560126894,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 2617.599999997765,
+            "frame": 86912,
+            "audioEndSec": 1.9707936507936508,
+            "power": 0.24283002306381668,
+            "hz": 620.0351493848858,
+            "band": "drill-620"
+          },
+          {
+            "at": 2637.5,
+            "frame": 88064,
+            "audioEndSec": 1.9969160997732427,
+            "power": 0.2471153777462693,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 2667.5,
+            "frame": 89216,
+            "audioEndSec": 2.0230385487528344,
+            "power": 0.24381491673249467,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 2687.39999999851,
+            "frame": 90368,
+            "audioEndSec": 2.049160997732426,
+            "power": 0.24466356091227162,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 2717.5,
+            "frame": 91520,
+            "audioEndSec": 2.0752834467120183,
+            "power": 0.24664321493579897,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 2747.599999997765,
+            "frame": 92672,
+            "audioEndSec": 2.10140589569161,
+            "power": 0.2427146561820086,
+            "hz": 620.0351493848858,
+            "band": "drill-620"
+          },
+          {
+            "at": 2767.7999999970198,
+            "frame": 93824,
+            "audioEndSec": 2.1275283446712017,
+            "power": 0.24684686171432965,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 2798.099999997765,
+            "frame": 94976,
+            "audioEndSec": 2.153650793650794,
+            "power": 0.24028459113529146,
+            "hz": 605.8881256133463,
+            "band": "drill-620"
+          }
+        ],
+        "rejoinWallMs": 20,
+        "firstRoutineResumeFrame": {
+          "at": 2817.5,
+          "frame": 96128,
+          "audioEndSec": 2.1797732426303855,
+          "power": 0.24910692170275642,
+          "hz": 300,
+          "band": "routine-300"
+        },
+        "strictGapSec": 0.0022562358276645433,
+        "observedResumeHz": 300,
+        "resumeRoutineFrames": [
+          {
+            "at": 2817.5,
+            "frame": 96128,
+            "audioEndSec": 2.1797732426303855,
+            "power": 0.24910692170275642,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2847.699999999255,
+            "frame": 97280,
+            "audioEndSec": 2.2058956916099772,
+            "power": 0.24212871507366854,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2877.39999999851,
+            "frame": 98432,
+            "audioEndSec": 2.2320181405895694,
+            "power": 0.2435199574805353,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2897.5,
+            "frame": 99584,
+            "audioEndSec": 2.258140589569161,
+            "power": 0.24921132083784403,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2927.5,
+            "frame": 100736,
+            "audioEndSec": 2.284263038548753,
+            "power": 0.24255551552169693,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2957.39999999851,
+            "frame": 101888,
+            "audioEndSec": 2.3103854875283445,
+            "power": 0.24302161049833643,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2977.39999999851,
+            "frame": 103040,
+            "audioEndSec": 2.3365079365079366,
+            "power": 0.24924621635459335,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 3007.2999999970198,
+            "frame": 104192,
+            "audioEndSec": 2.3626303854875284,
+            "power": 0.2430215830254654,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 3027.39999999851,
+            "frame": 105344,
+            "audioEndSec": 2.38875283446712,
+            "power": 0.24255482045553206,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 3057.39999999851,
+            "frame": 106496,
+            "audioEndSec": 2.414875283446712,
+            "power": 0.24921111650918945,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 3087.599999997765,
+            "frame": 107648,
+            "audioEndSec": 2.440997732426304,
+            "power": 0.24352063741840851,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 3107.39999999851,
+            "frame": 108800,
+            "audioEndSec": 2.4671201814058956,
+            "power": 0.2421290211540937,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 3137.599999997765,
+            "frame": 109952,
+            "audioEndSec": 2.4932426303854873,
+            "power": 0.24910698826889627,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 3157.39999999851,
+            "frame": 111104,
+            "audioEndSec": 2.5193650793650795,
+            "power": 0.2440430689134262,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 3187.699999999255,
+            "frame": 112256,
+            "audioEndSec": 2.545487528344671,
+            "power": 0.2417489675472902,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 3217.7999999970198,
+            "frame": 113408,
+            "audioEndSec": 2.571609977324263,
+            "power": 0.248935092398419,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 3237.599999997765,
+            "frame": 114560,
+            "audioEndSec": 2.597732426303855,
+            "power": 0.24458187391011693,
+            "hz": 300,
+            "band": "routine-300"
+          }
+        ],
+        "bytesReceived": 19244,
+        "cacheHit": false,
+        "loadAborted": false
       },
-      {
-        "file": "R2-b.wav",
-        "ttfbMs": 474,
-        "bytes": 25644,
-        "completed": true,
-        "aborted": false
-      }
-    ],
-    "meterBands": [
-      "silent",
-      "R2"
-    ]
-  },
-  "round2": {
-    "oldAudibleBeforeSwitch": true,
-    "r2OnsetAfterSwitchMs": 235,
-    "unplayedOld": {
-      "received": 25644,
-      "played": 2400,
-      "unplayed": 23244
+      "resumeMarker": {
+        "medianHz": 300,
+        "frameCount": 17,
+        "frames": [
+          {
+            "audioEndSec": 2.18,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.206,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.232,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.258,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.284,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.31,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.337,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.363,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.389,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.415,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.441,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.467,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.493,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.519,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.545,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.572,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.598,
+            "band": "routine-300",
+            "hz": 300
+          }
+        ]
+      },
+      "budget": {
+        "routineRetained": true,
+        "drillCache": [
+          "interrupt"
+        ],
+        "routineDecodedBytes": 1058400,
+        "drillDecodedBytes": 105840,
+        "totalDecodedBytes": 1164240,
+        "limitDecodedBytes": 1164240,
+        "retainedSourceBytes": 211200,
+        "limitSourceBytes": 211200
+      },
+      "finalPositionSec": 1.327891156462585,
+      "clientTraces": [
+        {
+          "file": "platform-left.wav",
+          "kind": "routine",
+          "bytes": 192044,
+          "ttfbMs": 118,
+          "completed": true,
+          "aborted": false
+        },
+        {
+          "file": "interrupt.wav",
+          "kind": "drill",
+          "bytes": 19244,
+          "ttfbMs": 111,
+          "completed": true,
+          "aborted": false
+        }
+      ],
+      "serverByFile": {
+        "platform-left.wav": {
+          "requests": 1,
+          "finished": 1,
+          "aborted": 0,
+          "bytesSent": 192044,
+          "entries": [
+            {
+              "ttfbMs": 100,
+              "bytesSent": 192044,
+              "bytesTotal": 192044,
+              "aborted": false,
+              "finished": true
+            }
+          ]
+        },
+        "interrupt.wav": {
+          "requests": 1,
+          "finished": 1,
+          "aborted": 0,
+          "bytesSent": 19244,
+          "entries": [
+            {
+              "ttfbMs": 100,
+              "bytesSent": 19244,
+              "bytesTotal": 19244,
+              "aborted": false,
+              "finished": true
+            }
+          ]
+        }
+      },
+      "pageErrors": []
     },
-    "r1FramesAfterSwitchRaw": 3,
-    "r1FramesAfterSwitch": 0,
-    "audibleFramesAfterStopRaw": 2,
-    "audibleFramesAfterStop": 0,
-    "switchAudioClock": 0.3308843537414966,
-    "stopAudioClock": 0.5804988662131519,
-    "signRejected": true,
-    "state": "已停止",
-    "signDisabled": true,
-    "traces": [
-      {
-        "file": "R1-a.wav",
-        "bytes": 25644,
-        "completed": true,
-        "aborted": false
+    "consecutive": {
+      "rounds": [
+        {
+          "round": 1,
+          "drill": "A",
+          "posBefore": 0.7201360544217685,
+          "evaluation": {
+            "seq": 1,
+            "drillId": "interrupt",
+            "outcome": "completed",
+            "clickAtPerf": 1964.8999999985099,
+            "actionAudioClock": 1.3119274376417234,
+            "resumeAtAudioClock": 2.07124716553288,
+            "interruptedPosSec": 0.7694784580498866,
+            "expectedResumeHz": 300,
+            "exitAudioMs": 0,
+            "exitWallMs": 12.100000001490116,
+            "strictRoutineWindowsAfterAction": 0,
+            "strictRoutineFrames": [],
+            "onsetFrameAtDeltaMs": 180.90000000223517,
+            "clickToReadyMs": 145.5,
+            "clickToOnsetMs": 180.90000000223517,
+            "readyToOnsetMs": 35.30000000074506,
+            "clickToScheduledMs": 159.31972789115645,
+            "drillFrames": [
+              {
+                "at": 2145.800000000745,
+                "frame": 65536,
+                "audioEndSec": 1.486077097505669,
+                "power": 0.16638584821894542,
+                "hz": 619.3820224719101,
+                "band": "drill-620"
+              },
+              {
+                "at": 2174.60000000149,
+                "frame": 66688,
+                "audioEndSec": 1.5121995464852607,
+                "power": 0.24388765941210094,
+                "hz": 620.0351493848858,
+                "band": "drill-620"
+              },
+              {
+                "at": 2194.60000000149,
+                "frame": 67840,
+                "audioEndSec": 1.5383219954648526,
+                "power": 0.2470849648522097,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 2224.89999999851,
+                "frame": 68992,
+                "audioEndSec": 1.5644444444444445,
+                "power": 0.2428044150944424,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 2254.89999999851,
+                "frame": 70144,
+                "audioEndSec": 1.5905668934240362,
+                "power": 0.24626593755963638,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 2274.60000000149,
+                "frame": 71296,
+                "audioEndSec": 1.6166893424036282,
+                "power": 0.24516134678585302,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 2304.699999999255,
+                "frame": 72448,
+                "audioEndSec": 1.6428117913832199,
+                "power": 0.24341806313847136,
+                "hz": 620.0351493848858,
+                "band": "drill-620"
+              },
+              {
+                "at": 2325.10000000149,
+                "frame": 73600,
+                "audioEndSec": 1.6689342403628118,
+                "power": 0.24723467880859193,
+                "hz": 620.5440900562852,
+                "band": "drill-620"
+              },
+              {
+                "at": 2354.60000000149,
+                "frame": 74752,
+                "audioEndSec": 1.6950566893424037,
+                "power": 0.24304066322473641,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 2384.89999999851,
+                "frame": 75904,
+                "audioEndSec": 1.7211791383219954,
+                "power": 0.24574833162051096,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 2404.800000000745,
+                "frame": 77056,
+                "audioEndSec": 1.7473015873015874,
+                "power": 0.24573014658455916,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 2435.10000000149,
+                "frame": 78208,
+                "audioEndSec": 1.773424036281179,
+                "power": 0.24305098783868695,
+                "hz": 620.0351493848858,
+                "band": "drill-620"
+              },
+              {
+                "at": 2454.60000000149,
+                "frame": 79360,
+                "audioEndSec": 1.799546485260771,
+                "power": 0.24723722919514288,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 2484.800000000745,
+                "frame": 80512,
+                "audioEndSec": 1.825668934240363,
+                "power": 0.2434041979682472,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 2514.5,
+                "frame": 81664,
+                "audioEndSec": 1.8517913832199546,
+                "power": 0.2451803788690765,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 2534.60000000149,
+                "frame": 82816,
+                "audioEndSec": 1.8779138321995466,
+                "power": 0.24624996391504692,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 2565,
+                "frame": 83968,
+                "audioEndSec": 1.9040362811791383,
+                "power": 0.2428099071981501,
+                "hz": 620.0351493848858,
+                "band": "drill-620"
+              },
+              {
+                "at": 2594.5,
+                "frame": 85120,
+                "audioEndSec": 1.9301587301587302,
+                "power": 0.24709215879523092,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 2614.800000000745,
+                "frame": 86272,
+                "audioEndSec": 1.956281179138322,
+                "power": 0.2438708265533374,
+                "hz": 620.5440900562852,
+                "band": "drill-620"
+              },
+              {
+                "at": 2644.699999999255,
+                "frame": 87424,
+                "audioEndSec": 1.9824036281179138,
+                "power": 0.244599773395818,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 2664.89999999851,
+                "frame": 88576,
+                "audioEndSec": 2.0085260770975055,
+                "power": 0.2466866211669931,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 2694.60000000149,
+                "frame": 89728,
+                "audioEndSec": 2.0346485260770977,
+                "power": 0.24271117420508734,
+                "hz": 620.0351493848858,
+                "band": "drill-620"
+              },
+              {
+                "at": 2724.5,
+                "frame": 90880,
+                "audioEndSec": 2.0607709750566894,
+                "power": 0.2468089913976794,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              }
+            ],
+            "rejoinWallMs": 19.400000002235174,
+            "firstRoutineResumeFrame": {
+              "at": 2744.60000000149,
+              "frame": 92032,
+              "audioEndSec": 2.086893424036281,
+              "power": 0.2444818104371378,
+              "hz": 380.9021113243762,
+              "band": "routine-400"
+            },
+            "strictGapSec": -0.009353741496598733,
+            "observedResumeHz": 300,
+            "resumeRoutineFrames": [
+              {
+                "at": 2744.60000000149,
+                "frame": 92032,
+                "audioEndSec": 2.086893424036281,
+                "power": 0.2444818104371378,
+                "hz": 380.9021113243762,
+                "band": "routine-400"
+              },
+              {
+                "at": 2774.5,
+                "frame": 93184,
+                "audioEndSec": 2.1130158730158732,
+                "power": 0.2424081744418065,
+                "hz": 300,
+                "band": "routine-300"
+              },
+              {
+                "at": 2794.60000000149,
+                "frame": 94336,
+                "audioEndSec": 2.139138321995465,
+                "power": 0.24318433298580688,
+                "hz": 300,
+                "band": "routine-300"
+              },
+              {
+                "at": 2824.699999999255,
+                "frame": 95488,
+                "audioEndSec": 2.1652607709750566,
+                "power": 0.24924228148520042,
+                "hz": 300,
+                "band": "routine-300"
+              },
+              {
+                "at": 2854.60000000149,
+                "frame": 96640,
+                "audioEndSec": 2.1913832199546484,
+                "power": 0.24286249406314442,
+                "hz": 300,
+                "band": "routine-300"
+              },
+              {
+                "at": 2874.60000000149,
+                "frame": 97792,
+                "audioEndSec": 2.2175056689342405,
+                "power": 0.2427066446960303,
+                "hz": 300,
+                "band": "routine-300"
+              },
+              {
+                "at": 2904.699999999255,
+                "frame": 98944,
+                "audioEndSec": 2.243628117913832,
+                "power": 0.24923063191347314,
+                "hz": 300,
+                "band": "routine-300"
+              },
+              {
+                "at": 2924.699999999255,
+                "frame": 100096,
+                "audioEndSec": 2.269750566893424,
+                "power": 0.24335097287050259,
+                "hz": 300,
+                "band": "routine-300"
+              },
+              {
+                "at": 2954.699999999255,
+                "frame": 101248,
+                "audioEndSec": 2.295873015873016,
+                "power": 0.24226568791951283,
+                "hz": 300,
+                "band": "routine-300"
+              },
+              {
+                "at": 2984.699999999255,
+                "frame": 102400,
+                "audioEndSec": 2.3219954648526078,
+                "power": 0.24914920781199612,
+                "hz": 300,
+                "band": "routine-300"
+              },
+              {
+                "at": 3004.60000000149,
+                "frame": 103552,
+                "audioEndSec": 2.3481179138321995,
+                "power": 0.24386703496054013,
+                "hz": 300,
+                "band": "routine-300"
+              },
+              {
+                "at": 3035.39999999851,
+                "frame": 104704,
+                "audioEndSec": 2.374240362811791,
+                "power": 0.2418704636574479,
+                "hz": 300,
+                "band": "routine-300"
+              },
+              {
+                "at": 3064.89999999851,
+                "frame": 105856,
+                "audioEndSec": 2.4003628117913833,
+                "power": 0.24899978831384015,
+                "hz": 300,
+                "band": "routine-300"
+              },
+              {
+                "at": 3085.60000000149,
+                "frame": 107008,
+                "audioEndSec": 2.426485260770975,
+                "power": 0.24440080936028524,
+                "hz": 300,
+                "band": "routine-300"
+              },
+              {
+                "at": 3115,
+                "frame": 108160,
+                "audioEndSec": 2.4526077097505667,
+                "power": 0.24152524075511506,
+                "hz": 300,
+                "band": "routine-300"
+              }
+            ],
+            "bytesReceived": 19244,
+            "cacheHit": false,
+            "loadAborted": false
+          },
+          "resumeMarker": {
+            "medianHz": 300,
+            "frameCount": 14,
+            "frames": [
+              {
+                "audioEndSec": 2.113,
+                "band": "routine-300",
+                "hz": 300
+              },
+              {
+                "audioEndSec": 2.139,
+                "band": "routine-300",
+                "hz": 300
+              },
+              {
+                "audioEndSec": 2.165,
+                "band": "routine-300",
+                "hz": 300
+              },
+              {
+                "audioEndSec": 2.191,
+                "band": "routine-300",
+                "hz": 300
+              },
+              {
+                "audioEndSec": 2.218,
+                "band": "routine-300",
+                "hz": 300
+              },
+              {
+                "audioEndSec": 2.244,
+                "band": "routine-300",
+                "hz": 300
+              },
+              {
+                "audioEndSec": 2.27,
+                "band": "routine-300",
+                "hz": 300
+              },
+              {
+                "audioEndSec": 2.296,
+                "band": "routine-300",
+                "hz": 300
+              },
+              {
+                "audioEndSec": 2.322,
+                "band": "routine-300",
+                "hz": 300
+              },
+              {
+                "audioEndSec": 2.348,
+                "band": "routine-300",
+                "hz": 300
+              },
+              {
+                "audioEndSec": 2.374,
+                "band": "routine-300",
+                "hz": 300
+              },
+              {
+                "audioEndSec": 2.4,
+                "band": "routine-300",
+                "hz": 300
+              },
+              {
+                "audioEndSec": 2.426,
+                "band": "routine-300",
+                "hz": 300
+              },
+              {
+                "audioEndSec": 2.453,
+                "band": "routine-300",
+                "hz": 300
+              }
+            ]
+          }
+        },
+        {
+          "round": 2,
+          "drill": "B",
+          "posBefore": 2.5208163265306123,
+          "evaluation": {
+            "seq": 2,
+            "drillId": "interrupt-alt",
+            "outcome": "completed",
+            "clickAtPerf": 4537.10000000149,
+            "actionAudioClock": 3.8806349206349204,
+            "resumeAtAudioClock": 4.642857142857142,
+            "interruptedPosSec": 2.578866213151927,
+            "expectedResumeHz": 400,
+            "exitAudioMs": 8.70748299319768,
+            "exitWallMs": 7.699999999254942,
+            "strictRoutineWindowsAfterAction": 0,
+            "strictRoutineFrames": [],
+            "onsetFrameAtDeltaMs": 167.39999999850988,
+            "clickToReadyMs": 145.39999999850988,
+            "clickToOnsetMs": 167.39999999850988,
+            "readyToOnsetMs": 22,
+            "clickToScheduledMs": 162.22222222222226,
+            "drillFrames": [
+              {
+                "at": 4704.5,
+                "frame": 178432,
+                "audioEndSec": 4.046077097505669,
+                "power": 0.057675204997376786,
+                "hz": 700,
+                "band": "drill-700"
+              },
+              {
+                "at": 4734.699999999255,
+                "frame": 179584,
+                "audioEndSec": 4.072199546485261,
+                "power": 0.2438524684397284,
+                "hz": 699.3470149253731,
+                "band": "drill-700"
+              },
+              {
+                "at": 4754.800000000745,
+                "frame": 180736,
+                "audioEndSec": 4.098321995464852,
+                "power": 0.24675879049664984,
+                "hz": 700.6542056074767,
+                "band": "drill-700"
+              },
+              {
+                "at": 4785.300000000745,
+                "frame": 181888,
+                "audioEndSec": 4.124444444444444,
+                "power": 0.24290997602688819,
+                "hz": 700,
+                "band": "drill-700"
+              },
+              {
+                "at": 4814.800000000745,
+                "frame": 183040,
+                "audioEndSec": 4.1505668934240365,
+                "power": 0.24693864464435059,
+                "hz": 700,
+                "band": "drill-700"
+              },
+              {
+                "at": 4834.5,
+                "frame": 184192,
+                "audioEndSec": 4.176689342403628,
+                "power": 0.24352782386972008,
+                "hz": 700.6542056074767,
+                "band": "drill-700"
+              },
+              {
+                "at": 4864.89999999851,
+                "frame": 185344,
+                "audioEndSec": 4.20281179138322,
+                "power": 0.24564537926465635,
+                "hz": 699.3470149253731,
+                "band": "drill-700"
+              },
+              {
+                "at": 4884.699999999255,
+                "frame": 186496,
+                "audioEndSec": 4.228934240362812,
+                "power": 0.24524095827918335,
+                "hz": 700.6178287731686,
+                "band": "drill-700"
+              },
+              {
+                "at": 4914.60000000149,
+                "frame": 187648,
+                "audioEndSec": 4.255056689342403,
+                "power": 0.24385225742927658,
+                "hz": 700,
+                "band": "drill-700"
+              },
+              {
+                "at": 4944.5,
+                "frame": 188800,
+                "audioEndSec": 4.2811791383219955,
+                "power": 0.2467583268760381,
+                "hz": 700,
+                "band": "drill-700"
+              },
+              {
+                "at": 4964.89999999851,
+                "frame": 189952,
+                "audioEndSec": 4.307301587301588,
+                "power": 0.24291018168152936,
+                "hz": 700.6178287731686,
+                "band": "drill-700"
+              },
+              {
+                "at": 4994.60000000149,
+                "frame": 191104,
+                "audioEndSec": 4.333424036281179,
+                "power": 0.2469390825398066,
+                "hz": 699.3470149253731,
+                "band": "drill-700"
+              },
+              {
+                "at": 5014.60000000149,
+                "frame": 192256,
+                "audioEndSec": 4.359546485260771,
+                "power": 0.24352783658368166,
+                "hz": 700,
+                "band": "drill-700"
+              },
+              {
+                "at": 5044.60000000149,
+                "frame": 193408,
+                "audioEndSec": 4.385668934240363,
+                "power": 0.2456449172802121,
+                "hz": 700,
+                "band": "drill-700"
+              },
+              {
+                "at": 5074.5,
+                "frame": 194560,
+                "audioEndSec": 4.4117913832199545,
+                "power": 0.2452408777878698,
+                "hz": 699.3832599118942,
+                "band": "drill-700"
+              },
+              {
+                "at": 5094.5,
+                "frame": 195712,
+                "audioEndSec": 4.437913832199547,
+                "power": 0.2438526006400001,
+                "hz": 700.6542056074767,
+                "band": "drill-700"
+              },
+              {
+                "at": 5124.699999999255,
+                "frame": 196864,
+                "audioEndSec": 4.464036281179139,
+                "power": 0.24675854996924926,
+                "hz": 699.3470149253731,
+                "band": "drill-700"
+              },
+              {
+                "at": 5154.60000000149,
+                "frame": 198016,
+                "audioEndSec": 4.49015873015873,
+                "power": 0.24290991219300206,
+                "hz": 700,
+                "band": "drill-700"
+              },
+              {
+                "at": 5174.699999999255,
+                "frame": 199168,
+                "audioEndSec": 4.516281179138322,
+                "power": 0.2469386742194048,
+                "hz": 700.6542056074767,
+                "band": "drill-700"
+              },
+              {
+                "at": 5204.699999999255,
+                "frame": 200320,
+                "audioEndSec": 4.542403628117913,
+                "power": 0.24352812922514394,
+                "hz": 699.3470149253731,
+                "band": "drill-700"
+              },
+              {
+                "at": 5224.60000000149,
+                "frame": 201472,
+                "audioEndSec": 4.568526077097506,
+                "power": 0.24564527111446552,
+                "hz": 700.6542056074767,
+                "band": "drill-700"
+              },
+              {
+                "at": 5254.5,
+                "frame": 202624,
+                "audioEndSec": 4.594648526077098,
+                "power": 0.24524078324610102,
+                "hz": 700,
+                "band": "drill-700"
+              },
+              {
+                "at": 5284.60000000149,
+                "frame": 203776,
+                "audioEndSec": 4.620770975056689,
+                "power": 0.2438522616932799,
+                "hz": 700,
+                "band": "drill-700"
+              }
+            ],
+            "rejoinWallMs": 30.100000001490116,
+            "firstRoutineResumeFrame": {
+              "at": 5334.60000000149,
+              "frame": 206080,
+              "audioEndSec": 4.673015873015873,
+              "power": 0.2439705463532215,
+              "hz": 400.10080645161287,
+              "band": "routine-400"
+            },
+            "strictGapSec": 0.0051587301587305845,
+            "observedResumeHz": 400,
+            "resumeRoutineFrames": [
+              {
+                "at": 5334.60000000149,
+                "frame": 206080,
+                "audioEndSec": 4.673015873015873,
+                "power": 0.2439705463532215,
+                "hz": 400.10080645161287,
+                "band": "routine-400"
+              },
+              {
+                "at": 5354.699999999255,
+                "frame": 207232,
+                "audioEndSec": 4.6991383219954646,
+                "power": 0.24381853823707753,
+                "hz": 400.1814882032668,
+                "band": "routine-400"
+              },
+              {
+                "at": 5384.800000000745,
+                "frame": 208384,
+                "audioEndSec": 4.725260770975057,
+                "power": 0.244130873067946,
+                "hz": 399.6978851963746,
+                "band": "routine-400"
+              },
+              {
+                "at": 5414.89999999851,
+                "frame": 209536,
+                "audioEndSec": 4.751383219954649,
+                "power": 0.24478289421809185,
+                "hz": 400.1814882032668,
+                "band": "routine-400"
+              },
+              {
+                "at": 5434.60000000149,
+                "frame": 210688,
+                "audioEndSec": 4.77750566893424,
+                "power": 0.24551698683277662,
+                "hz": 400.10080645161287,
+                "band": "routine-400"
+              },
+              {
+                "at": 5464.699999999255,
+                "frame": 211840,
+                "audioEndSec": 4.803628117913832,
+                "power": 0.24603966173157715,
+                "hz": 399.81867633726205,
+                "band": "routine-400"
+              },
+              {
+                "at": 5484.800000000745,
+                "frame": 212992,
+                "audioEndSec": 4.829750566893424,
+                "power": 0.24614568308950982,
+                "hz": 400.10080645161287,
+                "band": "routine-400"
+              },
+              {
+                "at": 5514.60000000149,
+                "frame": 214144,
+                "audioEndSec": 4.855873015873016,
+                "power": 0.2457903999879717,
+                "hz": 399.6978851963746,
+                "band": "routine-400"
+              },
+              {
+                "at": 5544.60000000149,
+                "frame": 215296,
+                "audioEndSec": 4.881995464852608,
+                "power": 0.24511742047999935,
+                "hz": 400.1814882032668,
+                "band": "routine-400"
+              },
+              {
+                "at": 5564.5,
+                "frame": 216448,
+                "audioEndSec": 4.9081179138322,
+                "power": 0.24439178833259806,
+                "hz": 400.10080645161287,
+                "band": "routine-400"
+              },
+              {
+                "at": 5594.89999999851,
+                "frame": 217600,
+                "audioEndSec": 4.934240362811791,
+                "power": 0.24390343797842226,
+                "hz": 399.81867633726205,
+                "band": "routine-400"
+              },
+              {
+                "at": 5624.5,
+                "frame": 218752,
+                "audioEndSec": 4.960362811791383,
+                "power": 0.24384528176062195,
+                "hz": 400.10080645161287,
+                "band": "routine-400"
+              },
+              {
+                "at": 5644.699999999255,
+                "frame": 219904,
+                "audioEndSec": 4.986485260770975,
+                "power": 0.24424073901280904,
+                "hz": 399.81867633726205,
+                "band": "routine-400"
+              },
+              {
+                "at": 5674.5,
+                "frame": 221056,
+                "audioEndSec": 5.012607709750567,
+                "power": 0.24493322134685888,
+                "hz": 400.10080645161287,
+                "band": "routine-400"
+              },
+              {
+                "at": 5694.5,
+                "frame": 222208,
+                "audioEndSec": 5.038730158730159,
+                "power": 0.24564635512722685,
+                "hz": 400.1814882032668,
+                "band": "routine-400"
+              }
+            ],
+            "bytesReceived": 19244,
+            "cacheHit": false,
+            "loadAborted": false
+          },
+          "resumeMarker": {
+            "medianHz": 400,
+            "frameCount": 15,
+            "frames": [
+              {
+                "audioEndSec": 4.673,
+                "band": "routine-400",
+                "hz": 400
+              },
+              {
+                "audioEndSec": 4.699,
+                "band": "routine-400",
+                "hz": 400
+              },
+              {
+                "audioEndSec": 4.725,
+                "band": "routine-400",
+                "hz": 400
+              },
+              {
+                "audioEndSec": 4.751,
+                "band": "routine-400",
+                "hz": 400
+              },
+              {
+                "audioEndSec": 4.778,
+                "band": "routine-400",
+                "hz": 400
+              },
+              {
+                "audioEndSec": 4.804,
+                "band": "routine-400",
+                "hz": 400
+              },
+              {
+                "audioEndSec": 4.83,
+                "band": "routine-400",
+                "hz": 400
+              },
+              {
+                "audioEndSec": 4.856,
+                "band": "routine-400",
+                "hz": 400
+              },
+              {
+                "audioEndSec": 4.882,
+                "band": "routine-400",
+                "hz": 400
+              },
+              {
+                "audioEndSec": 4.908,
+                "band": "routine-400",
+                "hz": 400
+              },
+              {
+                "audioEndSec": 4.934,
+                "band": "routine-400",
+                "hz": 400
+              },
+              {
+                "audioEndSec": 4.96,
+                "band": "routine-400",
+                "hz": 400
+              },
+              {
+                "audioEndSec": 4.986,
+                "band": "routine-400",
+                "hz": 400
+              },
+              {
+                "audioEndSec": 5.013,
+                "band": "routine-400",
+                "hz": 400
+              },
+              {
+                "audioEndSec": 5.039,
+                "band": "routine-400",
+                "hz": 400
+              }
+            ]
+          }
+        },
+        {
+          "round": 3,
+          "drill": "A",
+          "posBefore": 4.518866213151927,
+          "evaluation": {
+            "seq": 3,
+            "drillId": "interrupt",
+            "outcome": "completed",
+            "clickAtPerf": 7282.199999999255,
+            "actionAudioClock": 6.620589569160998,
+            "resumeAtAudioClock": 7.391519274376416,
+            "interruptedPosSec": 4.556598639455783,
+            "expectedResumeHz": 500,
+            "exitAudioMs": 11.609977324262388,
+            "exitWallMs": 12.300000000745058,
+            "strictRoutineWindowsAfterAction": 0,
+            "strictRoutineFrames": [],
+            "onsetFrameAtDeltaMs": 192.40000000223517,
+            "clickToReadyMs": 143.30000000074506,
+            "clickToOnsetMs": 192.40000000223517,
+            "readyToOnsetMs": 49.100000001490116,
+            "clickToScheduledMs": 170.9297052154186,
+            "drillFrames": [
+              {
+                "at": 7474.60000000149,
+                "frame": 300544,
+                "audioEndSec": 6.815056689342404,
+                "power": 0.24700249976382363,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 7505,
+                "frame": 301696,
+                "audioEndSec": 6.841179138321995,
+                "power": 0.24275683454019578,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 7524.699999999255,
+                "frame": 302848,
+                "audioEndSec": 6.867301587301587,
+                "power": 0.24642128726757612,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 7554.5,
+                "frame": 304000,
+                "audioEndSec": 6.893424036281179,
+                "power": 0.24496722158155856,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 7574.699999999255,
+                "frame": 305152,
+                "audioEndSec": 6.919546485260771,
+                "power": 0.24356484093854702,
+                "hz": 620.0351493848858,
+                "band": "drill-620"
+              },
+              {
+                "at": 7604.800000000745,
+                "frame": 306304,
+                "audioEndSec": 6.945668934240363,
+                "power": 0.2472007998597284,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 7634.5,
+                "frame": 307456,
+                "audioEndSec": 6.971791383219955,
+                "power": 0.24294691386425823,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 7654.699999999255,
+                "frame": 308608,
+                "audioEndSec": 6.997913832199546,
+                "power": 0.24592808495228446,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 7684.60000000149,
+                "frame": 309760,
+                "audioEndSec": 7.024036281179138,
+                "power": 0.24554406988400979,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 7714.5,
+                "frame": 310912,
+                "audioEndSec": 7.0501587301587305,
+                "power": 0.24316028075380444,
+                "hz": 620.0351493848858,
+                "band": "drill-620"
+              },
+              {
+                "at": 7734.800000000745,
+                "frame": 312064,
+                "audioEndSec": 7.076281179138322,
+                "power": 0.24725298097823437,
+                "hz": 620.5440900562852,
+                "band": "drill-620"
+              },
+              {
+                "at": 7764.699999999255,
+                "frame": 313216,
+                "audioEndSec": 7.102403628117914,
+                "power": 0.24327037967057746,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 7784.60000000149,
+                "frame": 314368,
+                "audioEndSec": 7.128526077097506,
+                "power": 0.2453729695516894,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 7814.60000000149,
+                "frame": 315520,
+                "audioEndSec": 7.154648526077097,
+                "power": 0.24608422587350257,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 7844.5,
+                "frame": 316672,
+                "audioEndSec": 7.1807709750566895,
+                "power": 0.24287516563890701,
+                "hz": 620.0351493848858,
+                "band": "drill-620"
+              },
+              {
+                "at": 7864.5,
+                "frame": 317824,
+                "audioEndSec": 7.206893424036281,
+                "power": 0.24715631639721647,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 7894.5,
+                "frame": 318976,
+                "audioEndSec": 7.233015873015873,
+                "power": 0.24370563577123783,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 7914.5,
+                "frame": 320128,
+                "audioEndSec": 7.259138321995465,
+                "power": 0.24479245703306526,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 7944.60000000149,
+                "frame": 321280,
+                "audioEndSec": 7.285260770975056,
+                "power": 0.24655238773574714,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 7974.60000000149,
+                "frame": 322432,
+                "audioEndSec": 7.3113832199546485,
+                "power": 0.24272770068316485,
+                "hz": 620.0351493848858,
+                "band": "drill-620"
+              },
+              {
+                "at": 7994.5,
+                "frame": 323584,
+                "audioEndSec": 7.337505668934241,
+                "power": 0.24691777822441438,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 8024.5,
+                "frame": 324736,
+                "audioEndSec": 7.363628117913832,
+                "power": 0.24422429721853345,
+                "hz": 619.962511715089,
+                "band": "drill-620"
+              },
+              {
+                "at": 8044.800000000745,
+                "frame": 325888,
+                "audioEndSec": 7.389750566893424,
+                "power": 0.2457772477599769,
+                "hz": 620.5440900562852,
+                "band": "drill-620"
+              }
+            ],
+            "rejoinWallMs": 30.200000002980232,
+            "firstRoutineResumeFrame": {
+              "at": 8074.60000000149,
+              "frame": 327040,
+              "audioEndSec": 7.415873015873016,
+              "power": 0.24475677804590065,
+              "hz": 499.7167138810198,
+              "band": "routine-500"
+            },
+            "strictGapSec": -0.0006462585034006096,
+            "observedResumeHz": 500,
+            "resumeRoutineFrames": [
+              {
+                "at": 8074.60000000149,
+                "frame": 327040,
+                "audioEndSec": 7.415873015873016,
+                "power": 0.24475677804590065,
+                "hz": 499.7167138810198,
+                "band": "routine-500"
+              },
+              {
+                "at": 8104.699999999255,
+                "frame": 328192,
+                "audioEndSec": 7.441995464852607,
+                "power": 0.24405654057955684,
+                "hz": 500.1890359168242,
+                "band": "routine-500"
+              },
+              {
+                "at": 8124.699999999255,
+                "frame": 329344,
+                "audioEndSec": 7.4681179138322,
+                "power": 0.2438780330777353,
+                "hz": 499.82563208369663,
+                "band": "routine-500"
+              },
+              {
+                "at": 8154.5,
+                "frame": 330496,
+                "audioEndSec": 7.494240362811792,
+                "power": 0.24432197357616273,
+                "hz": 499.7167138810198,
+                "band": "routine-500"
+              },
+              {
+                "at": 8184.5,
+                "frame": 331648,
+                "audioEndSec": 7.520362811791383,
+                "power": 0.24513817036580926,
+                "hz": 500.1890359168242,
+                "band": "routine-500"
+              },
+              {
+                "at": 8204.5,
+                "frame": 332800,
+                "audioEndSec": 7.546485260770975,
+                "power": 0.2458669386290629,
+                "hz": 499.7167138810198,
+                "band": "routine-500"
+              },
+              {
+                "at": 8234.5,
+                "frame": 333952,
+                "audioEndSec": 7.572607709750567,
+                "power": 0.24609774720377794,
+                "hz": 500.1890359168242,
+                "band": "routine-500"
+              },
+              {
+                "at": 8254.699999999255,
+                "frame": 335104,
+                "audioEndSec": 7.598730158730159,
+                "power": 0.24570053922520463,
+                "hz": 500.1890359168242,
+                "band": "routine-500"
+              },
+              {
+                "at": 8285.300000000745,
+                "frame": 336256,
+                "audioEndSec": 7.624852607709751,
+                "power": 0.24489912651322665,
+                "hz": 499.7167138810198,
+                "band": "routine-500"
+              },
+              {
+                "at": 8314.5,
+                "frame": 337408,
+                "audioEndSec": 7.650975056689342,
+                "power": 0.2441449157002705,
+                "hz": 500.1890359168242,
+                "band": "routine-500"
+              },
+              {
+                "at": 8334.5,
+                "frame": 338560,
+                "audioEndSec": 7.677097505668934,
+                "power": 0.243862727517909,
+                "hz": 499.7167138810198,
+                "band": "routine-500"
+              },
+              {
+                "at": 8364.5,
+                "frame": 339712,
+                "audioEndSec": 7.703219954648526,
+                "power": 0.24421154695710057,
+                "hz": 500.1890359168242,
+                "band": "routine-500"
+              },
+              {
+                "at": 8384.699999999255,
+                "frame": 340864,
+                "audioEndSec": 7.7293424036281175,
+                "power": 0.2449948316838818,
+                "hz": 500.1890359168242,
+                "band": "routine-500"
+              },
+              {
+                "at": 8414.60000000149,
+                "frame": 342016,
+                "audioEndSec": 7.75546485260771,
+                "power": 0.24577136418302326,
+                "hz": 499.7167138810198,
+                "band": "routine-500"
+              },
+              {
+                "at": 8444.60000000149,
+                "frame": 343168,
+                "audioEndSec": 7.781587301587302,
+                "power": 0.24610375410155788,
+                "hz": 500.1890359168242,
+                "band": "routine-500"
+              }
+            ],
+            "bytesReceived": 19244,
+            "cacheHit": false,
+            "loadAborted": false
+          },
+          "resumeMarker": {
+            "medianHz": 500,
+            "frameCount": 14,
+            "frames": [
+              {
+                "audioEndSec": 7.442,
+                "band": "routine-500",
+                "hz": 500
+              },
+              {
+                "audioEndSec": 7.468,
+                "band": "routine-500",
+                "hz": 500
+              },
+              {
+                "audioEndSec": 7.494,
+                "band": "routine-500",
+                "hz": 500
+              },
+              {
+                "audioEndSec": 7.52,
+                "band": "routine-500",
+                "hz": 500
+              },
+              {
+                "audioEndSec": 7.546,
+                "band": "routine-500",
+                "hz": 500
+              },
+              {
+                "audioEndSec": 7.573,
+                "band": "routine-500",
+                "hz": 500
+              },
+              {
+                "audioEndSec": 7.599,
+                "band": "routine-500",
+                "hz": 500
+              },
+              {
+                "audioEndSec": 7.625,
+                "band": "routine-500",
+                "hz": 500
+              },
+              {
+                "audioEndSec": 7.651,
+                "band": "routine-500",
+                "hz": 500
+              },
+              {
+                "audioEndSec": 7.677,
+                "band": "routine-500",
+                "hz": 500
+              },
+              {
+                "audioEndSec": 7.703,
+                "band": "routine-500",
+                "hz": 500
+              },
+              {
+                "audioEndSec": 7.729,
+                "band": "routine-500",
+                "hz": 500
+              },
+              {
+                "audioEndSec": 7.755,
+                "band": "routine-500",
+                "hz": 500
+              },
+              {
+                "audioEndSec": 7.782,
+                "band": "routine-500",
+                "hz": 500
+              }
+            ]
+          }
+        }
+      ],
+      "budgetSamples": [
+        {
+          "routineRetained": true,
+          "drillCache": [
+            "interrupt"
+          ],
+          "routineDecodedBytes": 1058400,
+          "drillDecodedBytes": 105840,
+          "totalDecodedBytes": 1164240,
+          "limitDecodedBytes": 1164240,
+          "retainedSourceBytes": 211200,
+          "limitSourceBytes": 211200
+        },
+        {
+          "routineRetained": true,
+          "drillCache": [
+            "interrupt-alt"
+          ],
+          "routineDecodedBytes": 1058400,
+          "drillDecodedBytes": 105840,
+          "totalDecodedBytes": 1164240,
+          "limitDecodedBytes": 1164240,
+          "retainedSourceBytes": 211200,
+          "limitSourceBytes": 211200
+        },
+        {
+          "routineRetained": true,
+          "drillCache": [
+            "interrupt"
+          ],
+          "routineDecodedBytes": 1058400,
+          "drillDecodedBytes": 105840,
+          "totalDecodedBytes": 1164240,
+          "limitDecodedBytes": 1164240,
+          "retainedSourceBytes": 211200,
+          "limitSourceBytes": 211200
+        }
+      ],
+      "finalBudget": {
+        "routineRetained": true,
+        "drillCache": [
+          "interrupt"
+        ],
+        "routineDecodedBytes": 1058400,
+        "drillDecodedBytes": 105840,
+        "totalDecodedBytes": 1164240,
+        "limitDecodedBytes": 1164240,
+        "retainedSourceBytes": 211200,
+        "limitSourceBytes": 211200
       },
-      {
-        "file": "R1-b.wav",
-        "bytes": 0,
-        "completed": false,
-        "aborted": true
+      "finalPositionSec": 5.187573696145126,
+      "clientTraces": [
+        {
+          "file": "platform-left.wav",
+          "kind": "routine",
+          "bytes": 192044,
+          "ttfbMs": 110,
+          "completed": true,
+          "aborted": false
+        },
+        {
+          "file": "interrupt.wav",
+          "kind": "drill",
+          "bytes": 19244,
+          "ttfbMs": 110,
+          "completed": true,
+          "aborted": false
+        },
+        {
+          "file": "interrupt-alt.wav",
+          "kind": "drill",
+          "bytes": 19244,
+          "ttfbMs": 110,
+          "completed": true,
+          "aborted": false
+        },
+        {
+          "file": "interrupt.wav",
+          "kind": "drill",
+          "bytes": 19244,
+          "ttfbMs": 108,
+          "completed": true,
+          "aborted": false
+        }
+      ],
+      "serverByFile": {
+        "platform-left.wav": {
+          "requests": 1,
+          "finished": 1,
+          "aborted": 0,
+          "bytesSent": 192044,
+          "entries": [
+            {
+              "ttfbMs": 100,
+              "bytesSent": 192044,
+              "bytesTotal": 192044,
+              "aborted": false,
+              "finished": true
+            }
+          ]
+        },
+        "interrupt.wav": {
+          "requests": 2,
+          "finished": 2,
+          "aborted": 0,
+          "bytesSent": 38488,
+          "entries": [
+            {
+              "ttfbMs": 100,
+              "bytesSent": 19244,
+              "bytesTotal": 19244,
+              "aborted": false,
+              "finished": true
+            },
+            {
+              "ttfbMs": 100,
+              "bytesSent": 19244,
+              "bytesTotal": 19244,
+              "aborted": false,
+              "finished": true
+            }
+          ]
+        },
+        "interrupt-alt.wav": {
+          "requests": 1,
+          "finished": 1,
+          "aborted": 0,
+          "bytesSent": 19244,
+          "entries": [
+            {
+              "ttfbMs": 100,
+              "bytesSent": 19244,
+              "bytesTotal": 19244,
+              "aborted": false,
+              "finished": true
+            }
+          ]
+        }
       },
-      {
-        "file": "R2-a.wav",
-        "bytes": 25644,
-        "completed": true,
-        "aborted": false
+      "pageErrors": []
+    },
+    "rapid": {
+      "burstPerf": 3278.800000000745,
+      "episodeB": {
+        "seq": 2,
+        "drillId": "interrupt-alt",
+        "outcome": "superseded",
+        "clickAtPerf": 3279,
+        "actionAudioClock": 2.6528798185941045,
+        "resumeAtAudioClock": null,
+        "interruptedPosSec": 1.330793650793651,
+        "expectedResumeHz": 300,
+        "exitAudioMs": 0,
+        "exitWallMs": 0,
+        "strictRoutineWindowsAfterAction": 0,
+        "strictRoutineFrames": [],
+        "onsetFrameAtDeltaMs": null,
+        "clickToReadyMs": 1.699999999254942,
+        "clickToOnsetMs": null,
+        "readyToOnsetMs": null,
+        "clickToScheduledMs": null,
+        "drillFrames": [],
+        "rejoinWallMs": 643.4000000022352,
+        "firstRoutineResumeFrame": null,
+        "strictGapSec": null,
+        "observedResumeHz": null,
+        "resumeRoutineFrames": [],
+        "bytesReceived": 0,
+        "cacheHit": false,
+        "loadAborted": true
       },
-      {
-        "file": "R2-b.wav",
-        "bytes": 0,
-        "completed": false,
-        "aborted": true
-      }
-    ],
-    "signaturesStillVisible": [
-      "R2稿名：换乘方向与东口入口签认时间：2026/12/10 18:40:50起声 230.0 ms｜接缝 0.0 ms"
-    ]
+      "episodeA": {
+        "seq": 3,
+        "drillId": "interrupt",
+        "outcome": "completed",
+        "clickAtPerf": 3279.800000000745,
+        "actionAudioClock": 2.6528798185941045,
+        "resumeAtAudioClock": 3.2728798185941046,
+        "interruptedPosSec": 1.330793650793651,
+        "expectedResumeHz": 300,
+        "exitAudioMs": 0,
+        "exitWallMs": 0,
+        "strictRoutineWindowsAfterAction": 0,
+        "strictRoutineFrames": [],
+        "onsetFrameAtDeltaMs": 43.100000001490116,
+        "clickToReadyMs": null,
+        "clickToOnsetMs": 43.100000001490116,
+        "readyToOnsetMs": 43,
+        "clickToScheduledMs": 20.000000000000018,
+        "drillFrames": [
+          {
+            "at": 3322.900000002235,
+            "frame": 118912,
+            "audioEndSec": 2.6964172335600907,
+            "power": 0.24700249976382363,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 3352.199999999255,
+            "frame": 120064,
+            "audioEndSec": 2.7225396825396824,
+            "power": 0.24275683454019578,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 3374,
+            "frame": 121216,
+            "audioEndSec": 2.7486621315192745,
+            "power": 0.24642128726757612,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 3401.5,
+            "frame": 122368,
+            "audioEndSec": 2.7747845804988662,
+            "power": 0.24496722158155856,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 3431.5,
+            "frame": 123520,
+            "audioEndSec": 2.800907029478458,
+            "power": 0.24356484093854702,
+            "hz": 620.0351493848858,
+            "band": "drill-620"
+          },
+          {
+            "at": 3451.699999999255,
+            "frame": 124672,
+            "audioEndSec": 2.82702947845805,
+            "power": 0.2472007998597284,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 3481.900000002235,
+            "frame": 125824,
+            "audioEndSec": 2.853151927437642,
+            "power": 0.24294691386425823,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 3501.699999999255,
+            "frame": 126976,
+            "audioEndSec": 2.8792743764172335,
+            "power": 0.24592808495228446,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 3531.800000000745,
+            "frame": 128128,
+            "audioEndSec": 2.905396825396825,
+            "power": 0.24554406988400979,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 3561.800000000745,
+            "frame": 129280,
+            "audioEndSec": 2.9315192743764173,
+            "power": 0.24316028075380444,
+            "hz": 620.0351493848858,
+            "band": "drill-620"
+          },
+          {
+            "at": 3582,
+            "frame": 130432,
+            "audioEndSec": 2.957641723356009,
+            "power": 0.24725298097823437,
+            "hz": 620.5440900562852,
+            "band": "drill-620"
+          },
+          {
+            "at": 3611.800000000745,
+            "frame": 131584,
+            "audioEndSec": 2.9837641723356008,
+            "power": 0.24327037967057746,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 3631.900000002235,
+            "frame": 132736,
+            "audioEndSec": 3.009886621315193,
+            "power": 0.2453729695516894,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 3661.800000000745,
+            "frame": 133888,
+            "audioEndSec": 3.0360090702947846,
+            "power": 0.24608422587350257,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 3691.800000000745,
+            "frame": 135040,
+            "audioEndSec": 3.0621315192743763,
+            "power": 0.24287516563890701,
+            "hz": 620.0351493848858,
+            "band": "drill-620"
+          },
+          {
+            "at": 3711.699999999255,
+            "frame": 136192,
+            "audioEndSec": 3.0882539682539685,
+            "power": 0.24715631639721647,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 3741.60000000149,
+            "frame": 137344,
+            "audioEndSec": 3.11437641723356,
+            "power": 0.24370563577123783,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 3771.699999999255,
+            "frame": 138496,
+            "audioEndSec": 3.140498866213152,
+            "power": 0.24479245703306526,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 3791.400000002235,
+            "frame": 139648,
+            "audioEndSec": 3.1666213151927436,
+            "power": 0.24655238773574714,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 3821.60000000149,
+            "frame": 140800,
+            "audioEndSec": 3.1927437641723357,
+            "power": 0.24272770068316485,
+            "hz": 620.0351493848858,
+            "band": "drill-620"
+          },
+          {
+            "at": 3841.400000002235,
+            "frame": 141952,
+            "audioEndSec": 3.2188662131519274,
+            "power": 0.24691777822441438,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 3871.900000002235,
+            "frame": 143104,
+            "audioEndSec": 3.244988662131519,
+            "power": 0.24422429721853345,
+            "hz": 619.962511715089,
+            "band": "drill-620"
+          },
+          {
+            "at": 3902.199999999255,
+            "frame": 144256,
+            "audioEndSec": 3.2711111111111113,
+            "power": 0.24355308529771763,
+            "hz": 620.5440900562852,
+            "band": "drill-620"
+          }
+        ],
+        "rejoinWallMs": 20.900000002235174,
+        "firstRoutineResumeFrame": {
+          "at": 3922.400000002235,
+          "frame": 145408,
+          "audioEndSec": 3.297233560090703,
+          "power": 0.2492305820785216,
+          "hz": 300,
+          "band": "routine-300"
+        },
+        "strictGapSec": -0.0006462585034014978,
+        "observedResumeHz": 300,
+        "resumeRoutineFrames": [
+          {
+            "at": 3922.400000002235,
+            "frame": 145408,
+            "audioEndSec": 3.297233560090703,
+            "power": 0.2492305820785216,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 3951.5,
+            "frame": 146560,
+            "audioEndSec": 3.3233560090702947,
+            "power": 0.24270648733828265,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 3972.5,
+            "frame": 147712,
+            "audioEndSec": 3.3494784580498864,
+            "power": 0.24286185734759932,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 4001.800000000745,
+            "frame": 148864,
+            "audioEndSec": 3.3756009070294786,
+            "power": 0.24924228138839485,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 4031.5,
+            "frame": 150016,
+            "audioEndSec": 3.4017233560090703,
+            "power": 0.24318496189024255,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 4051.400000002235,
+            "frame": 151168,
+            "audioEndSec": 3.427845804988662,
+            "power": 0.24240832334980938,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 4081.400000002235,
+            "frame": 152320,
+            "audioEndSec": 3.453968253968254,
+            "power": 0.24918414196976035,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 4111.400000002235,
+            "frame": 153472,
+            "audioEndSec": 3.480090702947846,
+            "power": 0.24369231740469952,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 4131.400000002235,
+            "frame": 154624,
+            "audioEndSec": 3.5062131519274375,
+            "power": 0.2419964298002052,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 4161.400000002235,
+            "frame": 155776,
+            "audioEndSec": 3.5323356009070297,
+            "power": 0.24905694883721083,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 4181.400000002235,
+            "frame": 156928,
+            "audioEndSec": 3.5584580498866214,
+            "power": 0.24422163773293423,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 4211.5,
+            "frame": 158080,
+            "audioEndSec": 3.584580498866213,
+            "power": 0.2416347224740629,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 4241.400000002235,
+            "frame": 159232,
+            "audioEndSec": 3.610702947845805,
+            "power": 0.24886323452055484,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 4261.400000002235,
+            "frame": 160384,
+            "audioEndSec": 3.636825396825397,
+            "power": 0.24476286492322485,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 4291.400000002235,
+            "frame": 161536,
+            "audioEndSec": 3.6629478458049887,
+            "power": 0.24132686975654855,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 4311.699999999255,
+            "frame": 162688,
+            "audioEndSec": 3.6890702947845804,
+            "power": 0.2486057792822207,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 4341.5,
+            "frame": 163840,
+            "audioEndSec": 3.7151927437641725,
+            "power": 0.24530855471960158,
+            "hz": 300,
+            "band": "routine-300"
+          }
+        ],
+        "bytesReceived": 0,
+        "cacheHit": true,
+        "loadAborted": false
+      },
+      "markerA": {
+        "medianHz": 300,
+        "frameCount": 16,
+        "frames": [
+          {
+            "audioEndSec": 3.323,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 3.349,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 3.376,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 3.402,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 3.428,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 3.454,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 3.48,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 3.506,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 3.532,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 3.558,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 3.585,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 3.611,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 3.637,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 3.663,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 3.689,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 3.715,
+            "band": "routine-300",
+            "hz": 300
+          }
+        ]
+      },
+      "drill700AfterBurst": 0,
+      "drill620AfterBurst": 23,
+      "budget": {
+        "routineRetained": true,
+        "drillCache": [
+          "interrupt"
+        ],
+        "routineDecodedBytes": 1058400,
+        "drillDecodedBytes": 105840,
+        "totalDecodedBytes": 1164240,
+        "limitDecodedBytes": 1164240,
+        "retainedSourceBytes": 211200,
+        "limitSourceBytes": 211200
+      },
+      "finalPositionSec": 1.7992290249433107,
+      "clientTraces": [
+        {
+          "file": "platform-left.wav",
+          "kind": "routine",
+          "bytes": 192044,
+          "aborted": false,
+          "completed": true
+        },
+        {
+          "file": "interrupt.wav",
+          "kind": "drill",
+          "bytes": 19244,
+          "aborted": false,
+          "completed": true
+        },
+        {
+          "file": "interrupt-alt.wav",
+          "kind": "drill",
+          "bytes": 0,
+          "aborted": true,
+          "completed": false
+        }
+      ],
+      "serverByFile": {
+        "platform-left.wav": {
+          "requests": 1,
+          "finished": 1,
+          "aborted": 0,
+          "bytesSent": 192044,
+          "entries": [
+            {
+              "ttfbMs": 100,
+              "bytesSent": 192044,
+              "bytesTotal": 192044,
+              "aborted": false,
+              "finished": true
+            }
+          ]
+        },
+        "interrupt.wav": {
+          "requests": 1,
+          "finished": 1,
+          "aborted": 0,
+          "bytesSent": 19244,
+          "entries": [
+            {
+              "ttfbMs": 100,
+              "bytesSent": 19244,
+              "bytesTotal": 19244,
+              "aborted": false,
+              "finished": true
+            }
+          ]
+        },
+        "interrupt-alt.wav": {
+          "requests": 1,
+          "finished": 0,
+          "aborted": 1,
+          "bytesSent": 0,
+          "entries": [
+            {
+              "ttfbMs": 100,
+              "bytesSent": 0,
+              "bytesTotal": 0,
+              "aborted": true,
+              "finished": false
+            }
+          ]
+        }
+      },
+      "pageErrors": []
+    },
+    "stop": {
+      "duringPlayback": {
+        "stopClock": 1.4628571428571429,
+        "audibleFrames": [],
+        "phase": "stopped",
+        "episode": {
+          "seq": 1,
+          "drillId": "interrupt",
+          "outcome": "stopped",
+          "clickAtPerf": 1726.1000000014901,
+          "actionAudioClock": 1.0913378684807256,
+          "resumeAtAudioClock": 1.862267573696145,
+          "interruptedPosSec": 0.5604988662131518,
+          "expectedResumeHz": 300,
+          "exitAudioMs": 8.707482993197235,
+          "exitWallMs": 11.699999999254942,
+          "strictRoutineWindowsAfterAction": 0,
+          "strictRoutineFrames": [],
+          "onsetFrameAtDeltaMs": 191.89999999850988,
+          "clickToReadyMs": 142.80000000074506,
+          "clickToOnsetMs": 191.89999999850988,
+          "readyToOnsetMs": 49,
+          "clickToScheduledMs": 170.92970521541952,
+          "drillFrames": [
+            {
+              "at": 1918,
+              "frame": 56576,
+              "audioEndSec": 1.2829024943310658,
+              "power": 0.2195672030521156,
+              "hz": 619.8795180722892,
+              "band": "drill-620"
+            },
+            {
+              "at": 1938.300000000745,
+              "frame": 57728,
+              "audioEndSec": 1.3090249433106576,
+              "power": 0.24651891389553984,
+              "hz": 619.962511715089,
+              "band": "drill-620"
+            },
+            {
+              "at": 1967.4000000022352,
+              "frame": 58880,
+              "audioEndSec": 1.3351473922902495,
+              "power": 0.24483769297037627,
+              "hz": 619.962511715089,
+              "band": "drill-620"
+            },
+            {
+              "at": 1997.800000000745,
+              "frame": 60032,
+              "audioEndSec": 1.3612698412698412,
+              "power": 0.24366814523551789,
+              "hz": 620.0351493848858,
+              "band": "drill-620"
+            },
+            {
+              "at": 2017.800000000745,
+              "frame": 61184,
+              "audioEndSec": 1.3873922902494331,
+              "power": 0.24716929731376577,
+              "hz": 619.962511715089,
+              "band": "drill-620"
+            },
+            {
+              "at": 2047.7000000029802,
+              "frame": 62336,
+              "audioEndSec": 1.413514739229025,
+              "power": 0.24289274549801565,
+              "hz": 619.962511715089,
+              "band": "drill-620"
+            },
+            {
+              "at": 2067.7000000029802,
+              "frame": 63488,
+              "audioEndSec": 1.4396371882086167,
+              "power": 0.24604430588336784,
+              "hz": 619.962511715089,
+              "band": "drill-620"
+            },
+            {
+              "at": 2097.7000000029802,
+              "frame": 64640,
+              "audioEndSec": 1.4657596371882087,
+              "power": 0.19154461002155246,
+              "hz": 620.398593200469,
+              "band": "drill-620"
+            }
+          ],
+          "rejoinWallMs": null,
+          "firstRoutineResumeFrame": null,
+          "strictGapSec": null,
+          "observedResumeHz": null,
+          "resumeRoutineFrames": [],
+          "bytesReceived": 19244,
+          "cacheHit": false,
+          "loadAborted": false
+        },
+        "banner": "已主动停止：全部声源停止、在途抓取中止，不会自动补播或接回；需重新点「播放例行稿」。"
+      },
+      "duringWaiting": {
+        "stopClock": 3.430748299319728,
+        "audibleFrames": [],
+        "phase": "stopped",
+        "episode": {
+          "seq": 2,
+          "drillId": "interrupt-alt",
+          "outcome": "stopped",
+          "clickAtPerf": 4063.900000002235,
+          "actionAudioClock": 3.430748299319728,
+          "resumeAtAudioClock": null,
+          "interruptedPosSec": 0.00902494331065773,
+          "expectedResumeHz": 300,
+          "exitAudioMs": 0,
+          "exitWallMs": 0,
+          "strictRoutineWindowsAfterAction": 0,
+          "strictRoutineFrames": [],
+          "onsetFrameAtDeltaMs": null,
+          "clickToReadyMs": 1.199999999254942,
+          "clickToOnsetMs": null,
+          "readyToOnsetMs": null,
+          "clickToScheduledMs": null,
+          "drillFrames": [],
+          "rejoinWallMs": null,
+          "firstRoutineResumeFrame": null,
+          "strictGapSec": null,
+          "observedResumeHz": null,
+          "resumeRoutineFrames": [],
+          "bytesReceived": 0,
+          "cacheHit": false,
+          "loadAborted": true
+        }
+      },
+      "serverByFile": {
+        "platform-left.wav": {
+          "requests": 1,
+          "finished": 1,
+          "aborted": 0,
+          "bytesSent": 192044,
+          "entries": [
+            {
+              "ttfbMs": 100,
+              "bytesSent": 192044,
+              "bytesTotal": 192044,
+              "aborted": false,
+              "finished": true
+            }
+          ]
+        },
+        "interrupt.wav": {
+          "requests": 1,
+          "finished": 1,
+          "aborted": 0,
+          "bytesSent": 19244,
+          "entries": [
+            {
+              "ttfbMs": 100,
+              "bytesSent": 19244,
+              "bytesTotal": 19244,
+              "aborted": false,
+              "finished": true
+            }
+          ]
+        },
+        "interrupt-alt.wav": {
+          "requests": 1,
+          "finished": 0,
+          "aborted": 1,
+          "bytesSent": 0,
+          "entries": [
+            {
+              "ttfbMs": 100,
+              "bytesSent": 0,
+              "bytesTotal": 0,
+              "aborted": true,
+              "finished": false
+            }
+          ]
+        }
+      },
+      "pageErrors": []
+    },
+    "manualReturn": {
+      "episode": {
+        "seq": 1,
+        "drillId": "interrupt",
+        "outcome": "manual-return",
+        "clickAtPerf": 2183.400000002235,
+        "actionAudioClock": 1.6108843537414965,
+        "resumeAtAudioClock": 1.8108390022675738,
+        "interruptedPosSec": 1.0597278911564625,
+        "expectedResumeHz": 300,
+        "exitAudioMs": 5.804988662131638,
+        "exitWallMs": 10.399999998509884,
+        "strictRoutineWindowsAfterAction": 0,
+        "strictRoutineFrames": [],
+        "onsetFrameAtDeltaMs": 165.30000000074506,
+        "clickToReadyMs": 141.39999999850988,
+        "clickToOnsetMs": 165.30000000074506,
+        "readyToOnsetMs": 23.800000000745058,
+        "clickToScheduledMs": 159.31972789115645,
+        "drillFrames": [
+          {
+            "at": 2348.7000000029802,
+            "frame": 78208,
+            "audioEndSec": 1.773424036281179,
+            "power": 0.05787622570929699,
+            "hz": 618.2242990654206,
+            "band": "drill-620"
+          },
+          {
+            "at": 2369.2000000029802,
+            "frame": 79360,
+            "audioEndSec": 1.799546485260771,
+            "power": 0.13607020114171664,
+            "hz": 620.0351493848858,
+            "band": "drill-620"
+          }
+        ],
+        "rejoinWallMs": 35,
+        "firstRoutineResumeFrame": {
+          "at": 2398.60000000149,
+          "frame": 80512,
+          "audioEndSec": 1.825668934240363,
+          "power": 0.16364756490318028,
+          "hz": 300,
+          "band": "routine-300"
+        },
+        "strictGapSec": -0.010170068027210766,
+        "observedResumeHz": 300,
+        "resumeRoutineFrames": [
+          {
+            "at": 2398.60000000149,
+            "frame": 80512,
+            "audioEndSec": 1.825668934240363,
+            "power": 0.16364756490318028,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2428.900000002235,
+            "frame": 81664,
+            "audioEndSec": 1.8517913832199546,
+            "power": 0.24351991048715227,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2448.7000000029802,
+            "frame": 82816,
+            "audioEndSec": 1.8779138321995466,
+            "power": 0.2492112330046825,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2478.7000000029802,
+            "frame": 83968,
+            "audioEndSec": 1.9040362811791383,
+            "power": 0.24255569945988353,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2508.7000000029802,
+            "frame": 85120,
+            "audioEndSec": 1.9301587301587302,
+            "power": 0.2430216311566619,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2528.7000000029802,
+            "frame": 86272,
+            "audioEndSec": 1.956281179138322,
+            "power": 0.24924607851122887,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2558.60000000149,
+            "frame": 87424,
+            "audioEndSec": 1.9824036281179138,
+            "power": 0.24302150537045458,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2578.7000000029802,
+            "frame": 88576,
+            "audioEndSec": 2.0085260770975055,
+            "power": 0.24255494138892894,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2608.5,
+            "frame": 89728,
+            "audioEndSec": 2.0346485260770977,
+            "power": 0.24921119775160688,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2638.60000000149,
+            "frame": 90880,
+            "audioEndSec": 2.0607709750566894,
+            "power": 0.2435206213616047,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2659.300000000745,
+            "frame": 92032,
+            "audioEndSec": 2.086893424036281,
+            "power": 0.2421288708624119,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2688.900000002235,
+            "frame": 93184,
+            "audioEndSec": 2.1130158730158732,
+            "power": 0.24910700971536592,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2709,
+            "frame": 94336,
+            "audioEndSec": 2.139138321995465,
+            "power": 0.24404314204202557,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2738.60000000149,
+            "frame": 95488,
+            "audioEndSec": 2.1652607709750566,
+            "power": 0.2417490427661059,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2768.7000000029802,
+            "frame": 96640,
+            "audioEndSec": 2.1913832199546484,
+            "power": 0.2489349818074501,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2788.900000002235,
+            "frame": 97792,
+            "audioEndSec": 2.2175056689342405,
+            "power": 0.24458185389493256,
+            "hz": 300,
+            "band": "routine-300"
+          },
+          {
+            "at": 2818.60000000149,
+            "frame": 98944,
+            "audioEndSec": 2.243628117913832,
+            "power": 0.2414234329053794,
+            "hz": 300,
+            "band": "routine-300"
+          }
+        ],
+        "bytesReceived": 19244,
+        "cacheHit": false,
+        "loadAborted": false
+      },
+      "resumeMarker": {
+        "medianHz": 300,
+        "frameCount": 16,
+        "frames": [
+          {
+            "audioEndSec": 1.852,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 1.878,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 1.904,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 1.93,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 1.956,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 1.982,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.009,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.035,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.061,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.087,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.113,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.139,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.165,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.191,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.218,
+            "band": "routine-300",
+            "hz": 300
+          },
+          {
+            "audioEndSec": 2.244,
+            "band": "routine-300",
+            "hz": 300
+          }
+        ]
+      },
+      "pageErrors": []
+    }
   },
-  "crossChecks": {
-    "serverLog": [
-      {
-        "path": "/samples/R2-a.wav",
-        "ttfbMs": 100,
-        "bytesSent": 25644,
-        "bytesTotal": 25644,
-        "aborted": false,
-        "finished": true,
-        "startedAt": "2026-12-10T18:40:48.559Z"
+  "checks": [
+    {
+      "name": "页面打开未拉取任何 wav",
+      "ok": true,
+      "detail": "0 条请求"
+    },
+    {
+      "name": "例行稿已实际响起并推进到目标位置",
+      "ok": true,
+      "detail": "位置 0.810s"
+    },
+    {
+      "name": "未到齐时显示等待状态（insert-waiting + 等待横幅）",
+      "ok": true,
+      "detail": "演练稿仍在传输，等待到齐… 旧例行声已在动作后退出，等待期间不会冒出任何旧声。"
+    },
+    {
+      "name": "冷开插听完整播完并自动接回",
+      "ok": true,
+      "detail": "completed"
+    },
+    {
+      "name": "插听动作→旧声退出 音频时钟 ≤100ms",
+      "ok": true,
+      "detail": "5.8ms"
+    },
+    {
+      "name": "插听动作后 100ms 内无旧例行完整输出窗",
+      "ok": true,
+      "detail": "leak=0"
+    },
+    {
+      "name": "旧声退出墙钟观测 ≤100ms",
+      "ok": true,
+      "detail": "11.9ms"
+    },
+    {
+      "name": "冷开点击→实际起声 ≤1200ms",
+      "ok": true,
+      "detail": "169.9ms"
+    },
+    {
+      "name": "到齐→起声 ≤180ms",
+      "ok": true,
+      "detail": "23.6ms"
+    },
+    {
+      "name": "插听结束→例行接回 ≤250ms",
+      "ok": true,
+      "detail": "20.0ms"
+    },
+    {
+      "name": "接回调度间隙 ≈0（同一音频时钟首尾相接）",
+      "ok": true,
+      "detail": "gap=0.002s"
+    },
+    {
+      "name": "冷开轮：回到实际中断位置且声标=300Hz",
+      "ok": true,
+      "detail": "中断 0.85s 期望 300Hz 实测中位 300Hz（17 窗）"
+    },
+    {
+      "name": "插听期间输出只有演练稿 A（无例行串声）",
+      "ok": true,
+      "detail": "620Hz 窗 24 个"
+    },
+    {
+      "name": "冷开演练稿 A 完整取得 19244B",
+      "ok": true,
+      "detail": "19244B"
+    },
+    {
+      "name": "服务端：例行稿与演练 A 各完整送达一次",
+      "ok": true,
+      "detail": "{\"platform-left.wav\":{\"f\":1,\"b\":192044},\"interrupt.wav\":{\"f\":1,\"b\":19244}}"
+    },
+    {
+      "name": "保留预算：例行 + 至多一份演练",
+      "ok": true,
+      "detail": "cache=interrupt total=1164240/1164240"
+    },
+    {
+      "name": "页面无未捕获异常",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "连续第1轮(A)完整播完",
+      "ok": true,
+      "detail": "completed"
+    },
+    {
+      "name": "连续第1轮 旧声退出 ≤100ms 且无泄漏窗",
+      "ok": true,
+      "detail": "audio=0.0ms leak=0"
+    },
+    {
+      "name": "连续第1轮 点击→起声 ≤1200ms",
+      "ok": true,
+      "detail": "180.9ms"
+    },
+    {
+      "name": "连续第1轮 到齐→起声 ≤180ms",
+      "ok": true,
+      "detail": "35.3ms"
+    },
+    {
+      "name": "连续第1轮 接回 ≤250ms",
+      "ok": true,
+      "detail": "19.4ms"
+    },
+    {
+      "name": "连续第1轮 回到实际中断位置且声标=300Hz",
+      "ok": true,
+      "detail": "中断 0.77s 期望 300 实测 300Hz"
+    },
+    {
+      "name": "连续第1轮 中断位置与点击前位置连续（无从头重播）",
+      "ok": true,
+      "detail": "点击前 0.72 / 记录 0.77"
+    },
+    {
+      "name": "连续第2轮(B)完整播完",
+      "ok": true,
+      "detail": "completed"
+    },
+    {
+      "name": "连续第2轮 旧声退出 ≤100ms 且无泄漏窗",
+      "ok": true,
+      "detail": "audio=8.7ms leak=0"
+    },
+    {
+      "name": "连续第2轮 点击→起声 ≤1200ms",
+      "ok": true,
+      "detail": "167.4ms"
+    },
+    {
+      "name": "连续第2轮 到齐→起声 ≤180ms",
+      "ok": true,
+      "detail": "22.0ms"
+    },
+    {
+      "name": "连续第2轮 接回 ≤250ms",
+      "ok": true,
+      "detail": "30.1ms"
+    },
+    {
+      "name": "连续第2轮 回到实际中断位置且声标=400Hz",
+      "ok": true,
+      "detail": "中断 2.58s 期望 400 实测 400Hz"
+    },
+    {
+      "name": "连续第2轮 中断位置与点击前位置连续（无从头重播）",
+      "ok": true,
+      "detail": "点击前 2.52 / 记录 2.58"
+    },
+    {
+      "name": "连续第3轮(A)完整播完",
+      "ok": true,
+      "detail": "completed"
+    },
+    {
+      "name": "连续第3轮 旧声退出 ≤100ms 且无泄漏窗",
+      "ok": true,
+      "detail": "audio=11.6ms leak=0"
+    },
+    {
+      "name": "连续第3轮 点击→起声 ≤1200ms",
+      "ok": true,
+      "detail": "192.4ms"
+    },
+    {
+      "name": "连续第3轮 到齐→起声 ≤180ms",
+      "ok": true,
+      "detail": "49.1ms"
+    },
+    {
+      "name": "连续第3轮 接回 ≤250ms",
+      "ok": true,
+      "detail": "30.2ms"
+    },
+    {
+      "name": "连续第3轮 回到实际中断位置且声标=500Hz",
+      "ok": true,
+      "detail": "中断 4.56s 期望 500 实测 500Hz"
+    },
+    {
+      "name": "连续第3轮 中断位置与点击前位置连续（无从头重播）",
+      "ok": true,
+      "detail": "点击前 4.52 / 记录 4.56"
+    },
+    {
+      "name": "连续轮：演练 A 被取得两次（第1轮冷取 + 第3轮淘汰后重取）",
+      "ok": true,
+      "detail": "A 请求 2 次 / 送达 38488B"
+    },
+    {
+      "name": "连续轮：演练 B 取得一次",
+      "ok": true,
+      "detail": "B 19244B"
+    },
+    {
+      "name": "反复切换实际重复取得字节 = 19244B（一份 A）",
+      "ok": true,
+      "detail": "repeatFetchBytes=19244"
+    },
+    {
+      "name": "连续轮每一刻缓存演练稿 ≤1 份",
+      "ok": true,
+      "detail": "interrupt ; interrupt-alt ; interrupt"
+    },
+    {
+      "name": "连续轮页面无异常",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "连点：第一次 B 被标记为 superseded",
+      "ok": true,
+      "detail": "superseded"
+    },
+    {
+      "name": "连点：最后一次 A 完整播完（last-selection-wins）",
+      "ok": true,
+      "detail": "completed"
+    },
+    {
+      "name": "连点：获胜 A 命中已到齐缓存",
+      "ok": true,
+      "detail": "cacheHit=true"
+    },
+    {
+      "name": "已到齐插听 点击→起声 ≤180ms",
+      "ok": true,
+      "detail": "43.1ms"
+    },
+    {
+      "name": "连点动作（B 点击）后旧声 100ms 内退出且无泄漏",
+      "ok": true,
+      "detail": "exit=0.0ms leak=0"
+    },
+    {
+      "name": "连点后输出中没有 B 的 700Hz 声标",
+      "ok": true,
+      "detail": "700Hz 窗 0"
+    },
+    {
+      "name": "连点后输出中确实响起最后选择的 A（620Hz）",
+      "ok": true,
+      "detail": "620Hz 窗 23"
+    },
+    {
+      "name": "连点后 A 播完回到冻结位置且声标 300Hz",
+      "ok": true,
+      "detail": "中断 1.33s 实测 300Hz"
+    },
+    {
+      "name": "被取代的 B 抓取已中止（客户端/服务端一致）",
+      "ok": true,
+      "detail": "clientAborted=true clientBytes=0"
+    },
+    {
+      "name": "服务端 B 请求被中断且未完整送达",
+      "ok": true,
+      "detail": "[{\"ttfbMs\":100,\"bytesSent\":0,\"bytesTotal\":0,\"aborted\":true,\"finished\":false}]"
+    },
+    {
+      "name": "连点结束缓存仅保留 A 一份演练",
+      "ok": true,
+      "detail": "interrupt"
+    },
+    {
+      "name": "连点场景页面无异常",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "播放中停止：状态为 stopped",
+      "ok": true,
+      "detail": "stopped"
+    },
+    {
+      "name": "播放中停止：插听轮次记为 stopped",
+      "ok": true,
+      "detail": "stopped"
+    },
+    {
+      "name": "播放中停止后 1.8s 内无任何动作后有声完整窗（不补播/不接回）",
+      "ok": true,
+      "detail": "audible=0"
+    },
+    {
+      "name": "停止横幅可见并说明持续安静/不接回",
+      "ok": true,
+      "detail": "已主动停止：全部声源停止、在途抓取中止，不会自动补播或接回；需重新点「播放例行稿」。"
+    },
+    {
+      "name": "等待中停止：状态 stopped 且 B 轮次 stopped",
+      "ok": true,
+      "detail": "stopped/stopped"
+    },
+    {
+      "name": "等待中停止后 1.2s 无动作后有声完整窗",
+      "ok": true,
+      "detail": "audible=0"
+    },
+    {
+      "name": "等待中的 B 抓取被中止",
+      "ok": true,
+      "detail": "aborted=true bytes=0"
+    },
+    {
+      "name": "停止组页面无异常",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "手动结束后轮次为 manual-return",
+      "ok": true,
+      "detail": "manual-return"
+    },
+    {
+      "name": "手动接回 ≤250ms",
+      "ok": true,
+      "detail": "35.0ms"
+    },
+    {
+      "name": "手动接回位置声标正确（≈1.0s→300Hz）",
+      "ok": true,
+      "detail": "实测 300Hz / 期望 300Hz"
+    },
+    {
+      "name": "手动接回场景页面无异常",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "browser": "159.0.8154.6",
+  "accountingConsecutiveRepeatBytes": 19244,
+  "accounting": {
+    "rounds": {
+      "cold": {
+        "firstInsert": {
+          "drill": "interrupt",
+          "drillBytesObtained": 19244,
+          "cacheHit": false,
+          "clickToReadyMs": 146.2,
+          "clickToOnsetMs": 169.9,
+          "readyToOnsetMs": 23.6,
+          "exitAudioMs": 5.8,
+          "exitWallMs": 11.9,
+          "rejoinMs": 20,
+          "resumeMarkerHz": 300,
+          "expectedMarkerHz": 300
+        },
+        "routineFileBytes": 192044,
+        "drillServerBytes": 19244
       },
-      {
-        "path": "/samples/R2-b.wav",
-        "ttfbMs": 450,
-        "bytesSent": 25644,
-        "bytesTotal": 25644,
-        "aborted": false,
-        "finished": true,
-        "startedAt": "2026-12-10T18:40:48.559Z"
+      "consecutive": [
+        {
+          "round": 1,
+          "drill": "A",
+          "bytesObtained": 19244,
+          "cacheHit": false,
+          "clickToOnsetMs": 180.9,
+          "readyToOnsetMs": 35.3,
+          "exitAudioMs": 0,
+          "rejoinMs": 19.4,
+          "interruptedPosSec": 0.769,
+          "resumeMarkerHz": 300,
+          "expectedMarkerHz": 300
+        },
+        {
+          "round": 2,
+          "drill": "B",
+          "bytesObtained": 19244,
+          "cacheHit": false,
+          "clickToOnsetMs": 167.4,
+          "readyToOnsetMs": 22,
+          "exitAudioMs": 8.7,
+          "rejoinMs": 30.1,
+          "interruptedPosSec": 2.579,
+          "resumeMarkerHz": 400,
+          "expectedMarkerHz": 400
+        },
+        {
+          "round": 3,
+          "drill": "A",
+          "bytesObtained": 19244,
+          "cacheHit": false,
+          "clickToOnsetMs": 192.4,
+          "readyToOnsetMs": 49.1,
+          "exitAudioMs": 11.6,
+          "rejoinMs": 30.2,
+          "interruptedPosSec": 4.557,
+          "resumeMarkerHz": 500,
+          "expectedMarkerHz": 500
+        }
+      ],
+      "rapid": {
+        "firstChoiceB": {
+          "outcome": "superseded",
+          "bytesReceived": 0,
+          "aborted": true
+        },
+        "lastChoiceA": {
+          "outcome": "completed",
+          "cacheHit": true,
+          "clickToOnsetMs": 43.1,
+          "resumeMarkerHz": 300
+        },
+        "drill700FramesAfterBurst": 0,
+        "serverBAbortedBytes": 0
       },
-      {
-        "path": "/samples/R1-a.wav",
-        "ttfbMs": 100,
-        "bytesSent": 25644,
-        "bytesTotal": 25644,
-        "aborted": false,
-        "finished": true,
-        "startedAt": "2026-12-10T18:40:51.397Z"
-      },
-      {
-        "path": "/samples/R1-b.wav",
-        "ttfbMs": 450,
-        "bytesSent": 0,
-        "bytesTotal": 0,
-        "aborted": true,
-        "finished": false,
-        "startedAt": "2026-12-10T18:40:51.397Z"
-      },
-      {
-        "path": "/samples/R2-a.wav",
-        "ttfbMs": 100,
-        "bytesSent": 25644,
-        "bytesTotal": 25644,
-        "aborted": false,
-        "finished": true,
-        "startedAt": "2026-12-10T18:40:51.698Z"
-      },
-      {
-        "path": "/samples/R2-b.wav",
-        "ttfbMs": 450,
-        "bytesSent": 0,
-        "bytesTotal": 0,
-        "aborted": true,
-        "finished": false,
-        "startedAt": "2026-12-10T18:40:51.698Z"
+      "stop": {
+        "playbackStopAudibleWindowsAfter": 0,
+        "waitingStopAudibleWindowsAfter": 0,
+        "waitingStopBBytes": 0
       }
-    ]
-  }
+    },
+    "repeatedFetchBytes": 19244,
+    "notes": [],
+    "budgetRule": "浏览器同时保留的可播放音频 ≤ 一份完整例行稿（192000 PCM B）+ 一份演练稿（19200 PCM B）= 211200 PCM B；解码 Float32 口径以 report 中 budget 为准（本机 AudioContext 44.1kHz 重采样）。",
+    "unplayedAudio": {
+      "methodology": "完整播完的演练轮次：已下载字节全部进入播出，演练侧未播=0；停止组按实测演练声标窗数×25ms 估算已播时长，差额为已下载未播（含 44B WAV 头口径差）；例行稿整份抓取后保留供快速接回，routineAheadUnplayedPcmBytes 按场景结束时例行位置之后的 PCM 字节计（16kHz/16bit/mono=32000B/s）。",
+      "cold": {
+        "drill": {
+          "file": "interrupt.wav",
+          "downloadedBytes": 19244,
+          "outcome": "completed",
+          "unplayedBytes": 0
+        },
+        "routine": {
+          "file": "platform-left.wav",
+          "downloadedFileBytes": 192044,
+          "pcmBytes": 192000,
+          "positionAtEndSec": 1.328,
+          "aheadUnplayedPcmBytes": 149507
+        }
+      },
+      "consecutive": {
+        "drillDownloadedBytes": 57732,
+        "completedRounds": 3,
+        "drillUnplayedBytes": 0,
+        "repeatedFetchBytes": 19244,
+        "routine": {
+          "pcmBytes": 192000,
+          "positionAtEndSec": 5.188,
+          "aheadUnplayedPcmBytes": 25998
+        }
+      },
+      "rapid": {
+        "primeACompletedBytes": 19244,
+        "firstChoiceB": {
+          "outcome": "superseded",
+          "receivedBytes": 0,
+          "aborted": true,
+          "unplayedBytes": 0
+        },
+        "lastChoiceA": {
+          "cacheHit": true,
+          "newDownloadBytes": 0
+        }
+      },
+      "stop": {
+        "insertADuringPlaybackStop": {
+          "downloadedBytes": 19244,
+          "outcome": "stopped",
+          "observedDrillWindows": 8,
+          "playedSecondsEst": 0.2,
+          "playedPcmBytesEst": 6400,
+          "downloadedButUnplayedBytesEst": 12800
+        },
+        "waitingBStop": {
+          "receivedBytes": 0,
+          "aborted": true,
+          "unplayedBytes": 0
+        }
+      }
+    }
+  },
+  "finishedAt": "2026-12-10T23:00:59.183Z",
+  "failureCount": 0
 }

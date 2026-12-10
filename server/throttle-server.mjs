@@ -75,5 +75,5 @@ const server = http.createServer(async (req, res) => {
 })
 
 server.listen(PORT, HOST, () => {
-  console.log(`校听台静态发布版：http://${HOST}:${PORT}/（4Mbps / RTT 100ms / 第二段 +350ms）`)
+  console.log(`广播插听校听台静态发布版：http://${HOST}:${PORT}/（4Mbps / RTT 100ms）`)
 })

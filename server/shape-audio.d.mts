@@ -3,7 +3,6 @@ import type http from 'node:http'
 export const NET_PROFILE: {
   throughputBytesPerSec: number
   rttMs: number
-  secondSegmentExtraMs: number
   chunkBytes: number
 }
 

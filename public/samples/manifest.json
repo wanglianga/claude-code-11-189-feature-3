@@ -1,44 +1,53 @@
 {
-  "scriptName": "换乘方向与东口入口",
-  "title": "换乘广播（新旧两版共用同一稿名）",
-  "segmentMs": 800,
+  "consoleName": "广播插听校听台",
   "sampleRate": 16000,
-  "segments": [
+  "networkProfile": {
+    "throughputMbps": 4,
+    "rttMs": 100
+  },
+  "routine": {
+    "id": "platform-left",
+    "file": "platform-left.wav",
+    "label": "例行广播 · 甲站常规稿",
+    "durationSec": 6,
+    "sizeBytes": 192044,
+    "segments": [
+      {
+        "fromSec": 0,
+        "toSec": 2,
+        "hz": 300,
+        "label": "例行声标① 300Hz"
+      },
+      {
+        "fromSec": 2,
+        "toSec": 4,
+        "hz": 400,
+        "label": "例行声标② 400Hz（甲站 2.00s 分界）"
+      },
+      {
+        "fromSec": 4,
+        "toSec": 6,
+        "hz": 500,
+        "label": "例行声标③ 500Hz"
+      }
+    ]
+  },
+  "drills": [
     {
-      "index": 1,
-      "role": "换乘方向",
-      "text": "请从东侧通道换乘。"
+      "id": "interrupt",
+      "file": "interrupt.wav",
+      "label": "演练稿 A",
+      "toneHz": 620,
+      "durationSec": 0.6,
+      "sizeBytes": 19244
     },
     {
-      "index": 2,
-      "role": "入口",
-      "text": "请使用东口进站。"
-    }
-  ],
-  "versions": [
-    {
-      "id": "R1",
-      "label": "旧版",
-      "files": [
-        "R1-a.wav",
-        "R1-b.wav"
-      ],
-      "markerHz": [
-        260,
-        340
-      ]
-    },
-    {
-      "id": "R2",
-      "label": "现行版",
-      "files": [
-        "R2-a.wav",
-        "R2-b.wav"
-      ],
-      "markerHz": [
-        440,
-        520
-      ]
+      "id": "interrupt-alt",
+      "file": "interrupt-alt.wav",
+      "label": "演练稿 B",
+      "toneHz": 700,
+      "durationSec": 0.6,
+      "sizeBytes": 19244
     }
   ]
 }

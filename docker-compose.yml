@@ -1,7 +1,8 @@
 services:
   audition-console:
     build: .
-    image: transfer-audition-console:latest
+    image: insert-audition-console:latest
+    container_name: insert-audition-console
     ports:
       - "8765:8765"
     environment:
